@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stranger Things: A Campanha - O Jogo Interativo de Escolhas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d;
+            color: #e5e7eb;
+            background-image: url('https://placehold.co/1200x800/181818/333333?text=Aventura+no+Mundo+Invertido');
+            background-size: cover;
+            background-attachment: fixed;
+        }
+        .text-neon-red { color: #e50914; text-shadow: 0 0 5px rgba(229, 9, 20, 0.8); }
+        .bg-inverted { background-color: rgba(20, 20, 20, 0.9); backdrop-filter: blur(5px); }
+        .btn-buy {
+            background-color: #e50914;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(229, 9, 20, 0.4);
+        }
+        .btn-buy:hover {
+            background-color: #ff3333;
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(229, 9, 20, 0.6);
+        }
+        .feature-box {
+            border: 1px solid rgba(229, 9, 20, 0.5);
+            transition: transform 0.3s;
+        }
+        .feature-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(229, 9, 20, 0.2);
+        }
+    </style>
+</head>
+<body class="min-h-screen pt-12 pb-12">
+
+    <!-- HEADER / HERO SECTION -->
+    <header class="text-center p-6 bg-inverted mx-auto max-w-4xl rounded-xl shadow-2xl">
+        <h1 class="text-5xl md:text-7xl font-black text-neon-red uppercase mb-4">
+            STRANGER THINGS: A CAMPANHA
+        </h1>
+        <p class="text-xl md:text-3xl font-semibold text-yellow-400 italic">
+            O seu destino em Hawkins. O seu sacrifício pela humanidade.
+        </p>
+    </header>
+
+    <!-- PITCH SECTION / DESCRIÇÃO PRINCIPAL (500 CARACTERES) -->
+    <main class="mx-auto max-w-4xl mt-10 p-6 bg-inverted rounded-xl shadow-2xl">
+        
+        <h2 class="text-4xl font-bold text-white mb-6 border-b border-gray-700 pb-2">
+            VOCÊ ESTÁ PRONTO PARA ENFRENTAR O MUNDO INVERTIDO?
+        </h2>
+
+        <p class="text-lg text-gray-300 mb-8 leading-relaxed font-medium bg-gray-800 p-4 rounded-lg border-l-4 border-neon-red">
+            **Stranger Things: A Campanha - O Jogo de 5 Atos.** Encare a saga completa de Hawkins! Você é o protagonista. Suas escolhas em 5 Atos épicos (T1 a T5) constroem sua história e determinam o final. **INVESTIGUE:** Cada decisão gera um Bônus (Força, Foco, Aliança) crucial. **LUTE:** Escolha entre Força Bruta ou Inteligência para resolver mistérios. Vecna e o Devorador de Mentes estão esperando. Sua vitória pode ser completa ou amarga. Pare a invasão do Mundo Invertido agora! Jogo de escolhas no formato Duskwood. Download imediato em ZIP.
+        </p>
+
+        <!-- FEATURES -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            <div class="feature-box p-4 rounded-lg bg-gray-900">
+                <h3 class="text-neon-red font-bold text-xl mb-2">5 TEMPORADAS DE RISCO</h3>
+                <p class="text-sm text-gray-400">Viva toda a saga, desde o desaparecimento de Will (T1) até a batalha final contra Vecna e o Devorador de Mentes (T5). O perigo evolui com você.</p>
+            </div>
+            <div class="feature-box p-4 rounded-lg bg-gray-900">
+                <h3 class="text-neon-red font-bold text-xl mb-2">ESCOLHAS RAMIFICADAS</h3>
+                <p class="text-sm text-gray-400">Decisões tensas em cada cena, moldando seu Bônus de Habilidade para os desafios dos próximos Atos.</p>
+            </div>
+            <div class="feature-box p-4 rounded-lg bg-gray-900">
+                <h3 class="text-neon-red font-bold text-xl mb-2">MÚLTIPLOS FINAIS</h3>
+                <p class="text-sm text-gray-400">Você alcançará a VITÓRIA COMPLETA, ou restará apenas uma CICATRIZ, permitindo que a ameaça retorne?</p>
+            </div>
+            <div class="feature-box p-4 rounded-lg bg-gray-900">
+                <h3 class="text-neon-red font-bold text-xl mb-2">DOWNLOAD IMEDIATO</h3>
+                <p class="text-sm text-gray-400">Receba o arquivo ZIP completo e jogue em qualquer navegador no seu celular ou computador. Não requer instalação.</p>
+            </div>
+        </div>
+
+        <!-- CALL TO ACTION -->
+        <div class="text-center">
+            <p class="text-2xl text-white font-bold mb-6">TORNE-SE O HERÓI QUE HAWKINS PRECISA!</p>
+            <!-- LINK DA KIWIFY INSERIDO AQUI -->
+            <a href="https://pay.kiwify.com.br/XyYqO1o" target="_blank" class="btn-buy inline-block px-10 py-4 text-xl text-white font-black rounded-lg uppercase tracking-wider">
+                COMPRAR AGORA - R$9,99
+            </a>
+            <p class="text-sm text-gray-500 mt-3">Compatível com todos os navegadores. **Download imediato do arquivo ZIP** após a confirmação do pagamento.</p>
+        </div>
+    </main>
+
+    <!-- TESTIMONIALS (MOCK) - Seção Ampliada -->
+    <section class="mx-auto max-w-4xl mt-10 p-6 bg-inverted rounded-xl shadow-2xl">
+        <h2 class="text-3xl font-bold text-neon-red mb-6 text-center">O QUE OS JOGADORES ESTÃO DIZENDO</h2>
+        <div class="space-y-4">
+            
+            <!-- 1 (Original) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "Finalmente um jogo que me permite salvar (ou condenar) o Dustin! A tensão das escolhas é incrível." - Lucas S.
+            </blockquote>
+            <!-- 2 (Original) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "Joguei três vezes. Cada final foi completamente diferente. É viciante." - Max M.
+            </blockquote>
+            <!-- 3 (Novo: Imersão/Preço) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "A imersão é total! Parecia que eu estava decidindo a vida do Hopper no Starcourt. Melhor R$9,99 investido!" - Cláudia M.
+            </blockquote>
+            <!-- 4 (Novo: Estratégia/Peso) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "Gosto que minhas escolhas realmente têm peso. Não é só clicar. A rota de Gênio Tático é super satisfatória." - Eduardo R.
+            </blockquote>
+            <!-- 5 (Novo: Dificuldade/Vecna) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "Achei que seria fácil, mas o Ato IV (Vecna) me fez voltar três vezes. O desafio é real!" - Bruno F.
+            </blockquote>
+            <!-- 6 (Novo: Narrativa/Controle) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "O final que consegui foi agridoce, mas foi MEU final. O controle da narrativa é o ponto forte." - Sofia L.
+            </blockquote>
+            <!-- 7 (Novo: Mobile/Acessibilidade) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "Perfeito para jogar no celular. Roda liso no navegador e a história te prende. Compra obrigatória para fãs." - Rafael V.
+            </blockquote>
+            <!-- 8 (Novo: Aliança/Cooperação) -->
+            <blockquote class="p-4 bg-gray-900 rounded-lg border-l-4 border-yellow-500 italic">
+                "Consegui fechar o portal usando a Aliança! Mostraram que a força dos laços vence o Devorador de Mentes." - Júlia P.
+            </blockquote>
+        </div>
+    </section>
+
+</body>
+</html>
+
